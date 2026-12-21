@@ -57,6 +57,15 @@ A comparative hydrologic modeling study evaluating how **Conservation Agricultur
 
 3. **Practical implication:** Combining soil cover (Conservation Agriculture) with structural measures (terracing) substantially increases water retention and reduces peak flash-flood erosion risk.
 
+### Key Visuals
+
+![HEC-HMS Scenario Comparison](hec_hms/qamashi_hec_hms_comparison.png)
+
+![Catchment Delineation](figures/01_catchment_delineation.png)
+![Candidate Outlets](figures/01b_candidate_outlets.png)
+![Climate and Water Balance](figures/02_climate_water_balance.png)
+![Soil HSG and Curve Number](figures/03_soil_hsg_cn.png)
+
 ## 5. Modeling Limitations & Assumptions
 
 This study is intended for **relative scenario comparison (`Δ%`)** rather than absolute flood forecasting. Key limitations include:
@@ -73,11 +82,19 @@ This study is intended for **relative scenario comparison (`Δ%`)** rather than 
 
 ```
 agrohydrology-qamashi/
-├── hec_hms/
-│   ├── plot_results.py                 # Python visualization script
-│   └── qamashi_hec_hms_comparison.jpg  # Comparative performance chart
-├── docs/
-│   └── agrohydrology_cheatsheet.pdf    # Core theory, formulas & roadmap
+├── figures/                                # Catchment, climate, soil & CN maps
+│   ├── 01_catchment_delineation.png
+│   ├── 01b_candidate_outlets.png
+│   ├── 02_climate_water_balance.png
+│   └── 03_soil_hsg_cn.png
+├── hec_hms/                                # Hydrologic modeling & visualization
+│   ├── Qamashi_CA_Scenarios/               # HEC-HMS project files
+│   ├── plot_results.py                     # Python visualization script
+│   └── qamashi_hec_hms_comparison.png      # Comparative performance chart
+├── notebooks/                              # Data processing & analysis notebooks
+├── processed/                              # Cleaned tables, vector layers & parameters
+├── raw/                                    # Raw climate datasets (CHIRPS, MODIS ET)
+├── LICENSE
 └── README.md
 
 ```
