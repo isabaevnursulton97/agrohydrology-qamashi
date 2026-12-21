@@ -102,12 +102,33 @@ agrohydrology-qamashi/
 ## 7. How to Reproduce the Chart
 
 ```
-cd hec_hms
-python plot_results.py
+## 7. How to Reproduce the Study
+
+1. **Data Preparation & Climate Analysis (`gee/` & `notebooks/`):**
+   - Raw precipitation (`CHIRPS`) and evapotranspiration (`MODIS`) datasets are located in `raw/`.
+   - Heavy raster layers (`Copernicus DEM 30m`, `ESA WorldCover 2021`, `OpenLandMap`) are excluded due to GitHub file size limits and can be exported via Google Earth Engine.
+   - Pre-computed catchment boundaries, soil/landcover summaries, Curve Number (`CN`) tables, and Gumbel design storms are available in `processed/`.
+
+2. **Hydrologic Modeling (`HEC-HMS 4.14`):**
+   - Open the project inside `hec_hms/Qamashi_CA_Scenarios/` in **HEC-HMS 4.14**.
+   - Run the basin and meteorological scenarios to reproduce peak discharge and total runoff volumes.
+
+3. **Visualization (`Python 3.x`):**
+   ```bash
+   cd hec_hms
+   python plot_results.py
 
 ```
 
-*Requires Python 3.x with `matplotlib` and `numpy`.*
+### Software & Environment Requirements
+   - **Hydrologic Modeling:** HEC-HMS `4.14`
+   - **Remote Sensing:** Google Earth Engine (GEE)
+   - **Python (`3.13`):**
+     ```bash
+     pip install matplotlib numpy pandas scipy geopandas shapely rasterio
+     ```
+     - *Visualization (`plot_results.py`):* `matplotlib`, `numpy`
+     - *Data processing & geospatial analysis:* `pandas`, `scipy`, `geopandas`, `shapely`, `rasterio`
 
 ## Citation
 
