@@ -1,0 +1,35 @@
+Meteorology: Met_T25_40.7mm
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:06:13
+     Version: 4.14
+     Unit System: Metric
+     Set Missing Data to Default: Yes
+     Precipitation Method: Hypothetical Storm
+     Air Temperature Method: None
+     Atmospheric Pressure Method: None
+     Dew Point Method: None
+     Wind Speed Method: None
+     Shortwave Radiation Method: None
+     Longwave Radiation Method: None
+     Snowmelt Method: None
+     Evapotranspiration Method: No Evapotranspiration
+     Use Basin Model: S0_Baseline
+     Use Basin Model: S100_CA100
+     Use Basin Model: S100_Sens_Terr
+     Use Basin Model: S50_CA50
+End:
+
+Precip Method Parameters: Hypothetical Storm
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:06:47
+     Precipitation Method: Point Depth
+     Storm Depth: 40.70
+     Storm Type: SCS Type II
+     Depth-Area Reduction Method: No Reduction
+     Uniform Depth: Yes
+End:
+
+Subbasin: Qamashi_Subbasin
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:06:47
+End:

@@ -1,0 +1,7 @@
+class_code,class_name,pixel_count,area_km2,share_pct
+30,Grassland,319839,31.984,61.72
+40,Cropland,181063,18.106,34.94
+50,Built-up,12210,1.221,2.36
+60,Bare / sparse veg.,2839,0.284,0.55
+80,Permanent water,1780,0.178,0.34
+10,Tree cover,480,0.048,0.09

@@ -1,0 +1,6 @@
+return_period_yr,exceedance_prob_pct,gumbel_reduced_variate,precip_24h_mm
+2,50.0,0.3665,22.48
+5,20.0,1.4999,29.77
+10,10.0,2.2504,34.6
+25,4.0,3.1985,40.7
+50,2.0,3.9019,45.23

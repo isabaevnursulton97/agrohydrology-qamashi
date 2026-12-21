@@ -1,0 +1,55 @@
+Project: Qamashi_CA_Scenarios
+     Description: 
+     Version: 4.14
+     Filepath Separator: \
+     DSS File Name: Qamashi_CA_Scenarios.dss
+     Time Zone ID: Asia/Tashkent
+End:
+
+Precipitation: Met_T10_34.6mm
+     Filename: Met_T10_34.6mm.met
+     Description: 
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:04:07
+End:
+
+Precipitation: Met_T25_40.7mm
+     Filename: Met_T25_40.7mm.met
+     Description: 
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:06:47
+End:
+
+Basin: S0_Baseline
+     Filename: S0_Baseline.basin
+     Description: 
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 12:45:29
+End:
+
+Basin: S50_CA50
+     Filename: S50_CA50.basin
+     Description: 
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 12:59:24
+End:
+
+Basin: S100_CA100
+     Filename: S100_CA100.basin
+     Description: 
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 12:47:26
+End:
+
+Basin: S100_Sens_Terr
+     Filename: S100_Sens_Terr.basin
+     Description: CN = 74.00, Lag Time = 175.1
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:47:40
+End:
+
+Control: Ctrl_48h_15min
+     FileName: Ctrl_48h_15min.control
+     Description: 
+End:
+

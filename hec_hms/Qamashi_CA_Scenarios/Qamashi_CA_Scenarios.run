@@ -1,0 +1,141 @@
+Run: Run_T10_S0
+     Default Description: Yes
+     Log File: Run_T10_S0.log
+     DSS File: Run_T10_S0.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:52:15
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:20:43
+     Basin: S0_Baseline
+     Precip: Met_T10_34.6mm
+     Control: Ctrl_48h_15min
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Run_T10_S100
+     Default Description: Yes
+     Log File: Run_T10_S100.log
+     DSS File: Run_T10_S100.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:14:28
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:20:45
+     Basin: S100_CA100
+     Precip: Met_T10_34.6mm
+     Control: Ctrl_48h_15min
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Run_T10_S50
+     Default Description: Yes
+     Log File: Run_T10_S50.log
+     DSS File: Run_T10_S50.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:14:09
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:20:45
+     Basin: S50_CA50
+     Precip: Met_T10_34.6mm
+     Control: Ctrl_48h_15min
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Run_T10_Terr
+     Default Description: Yes
+     Log File: Run_T10_Terr.log
+     DSS File: Run_T10_Terr.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:15:26
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:52:36
+     Basin: S100_Sens_Terr
+     Precip: Met_T10_34.6mm
+     Control: Ctrl_48h_15min
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Run_T25_S0
+     Default Description: Yes
+     Log File: Run_T25_S0.log
+     DSS File: Run_T25_S0.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:52:11
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:20:45
+     Basin: S0_Baseline
+     Precip: Met_T25_40.7mm
+     Control: Ctrl_48h_15min
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Run_T25_S100
+     Default Description: Yes
+     Log File: Run_T25_S100.log
+     DSS File: Run_T25_S100.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:16:44
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:20:45
+     Basin: S100_CA100
+     Precip: Met_T25_40.7mm
+     Control: Ctrl_48h_15min
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Run_T25_S50
+     Default Description: Yes
+     Log File: Run_T25_S50.log
+     DSS File: Run_T25_S50.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:52:11
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:20:46
+     Basin: S50_CA50
+     Precip: Met_T25_40.7mm
+     Control: Ctrl_48h_15min
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+
+Run: Run_T25_Terr
+     Default Description: Yes
+     Log File: Run_T25_Terr.log
+     DSS File: Run_T25_Terr.dss
+     Is Save Spatial Results: No
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 13:52:10
+     Last Execution Date: 19 December 2026
+     Last Execution Time: 13:52:36
+     Basin: S100_Sens_Terr
+     Precip: Met_T25_40.7mm
+     Control: Ctrl_48h_15min
+     Save State Type: None
+     Time-Series Output: Save All
+     Time Series Results Manager Start:
+     Time Series Results Manager End:
+End:
+

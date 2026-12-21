@@ -1,0 +1,13 @@
+class_code,class_name,hsg,area_km2,share_pct,cn_s0,cn_s50,cn_s100,cn_s100_terr
+30,Grassland,B,20.276,39.13,69,69.0,69,69
+40,Cropland,C,13.88,26.78,84,82.0,80,77
+30,Grassland,C,11.708,22.59,79,79.0,79,79
+40,Cropland,B,4.226,8.16,76,74.0,72,69
+50,Built-up,C,0.996,1.92,87,87.0,87,87
+50,Built-up,B,0.225,0.43,82,82.0,82,82
+60,Bare / sparse veg.,B,0.203,0.39,86,86.0,86,86
+80,Permanent water,C,0.131,0.25,98,98.0,98,98
+60,Bare / sparse veg.,C,0.081,0.16,91,91.0,91,91
+80,Permanent water,B,0.047,0.09,98,98.0,98,98
+10,Tree cover,B,0.03,0.06,60,60.0,60,60
+10,Tree cover,C,0.018,0.03,73,73.0,73,73

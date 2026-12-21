@@ -1,0 +1,78 @@
+Basin: S100_CA100
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 12:45:47
+     Version: 4.14
+     Filepath Separator: \
+     Unit System: Metric
+     Missing Flow To Zero: No
+     Enable Flow Ratio: No
+     Compute Local Flow At Junctions: No
+     Unregulated Output Required: No
+
+     Enable Sediment Routing: No
+End:
+
+Subbasin: Qamashi_Subbasin
+     Last Modified Date: 19 December 2026
+     Last Modified Time: 12:47:26
+     Canvas X: 959.0443686006827
+     Canvas Y: 395.90443686006824
+     From Canvas X: 959.0443686006827
+     From Canvas Y: 395.90443686006824
+     Area: 51.82
+
+     Discretization: None
+     File: S100_CA100.sqlite
+
+     Canopy: None
+     Allow Simultaneous Precip Et: No
+     Plant Uptake Method: None
+
+     Surface: None
+
+     LossRate: SCS
+     Percent Impervious Area: 0.0
+     Curve Number: 75.05
+
+     Transform: SCS
+     Lag: 169.9
+     Unitgraph Type: STANDARD
+
+     Baseflow: None
+End:
+
+Basin Layer Properties:
+     Element Layer:
+          Name: Icons
+          Layer shown: Yes
+     End Layer:
+End:
+
+Basin Spatial Properties:
+End:
+
+Basin Schematic Properties:
+     Last View N: 420.90443686006824
+     Last View S: 370.90443686006824
+     Last View W: 934.0443686006827
+     Last View E: 984.0443686006827
+     Maximum View N: 420.90443686006824
+     Maximum View S: 370.90443686006824
+     Maximum View W: 934.0443686006827
+     Maximum View E: 984.0443686006827
+     Extent Method: Manual
+     Buffer: 0
+     Draw Icons: Yes
+     Draw Icon Labels: Name
+     Draw Map Objects: No
+     Draw Gridlines: No
+     Draw Flow Direction: No
+     Draw HillShade Layer: Yes
+     Draw Elevation Layer: Yes
+     Elevation Layer Color Palette: Gray Scale
+     Ignore Elevation Color Ramp Scale: No
+     Use Interpolated Color Ramp for Elevation Layer: Yes
+     Color Ramp Opacity Level for Elevation Layer: 33.0
+     Fix Element Locations: No
+     Fix Hydrologic Order: No
+End:
